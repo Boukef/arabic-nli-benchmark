@@ -1,0 +1,4 @@
+params,mean_cv_accuracy,std_cv_accuracy
+"{'shrinkage': 'auto', 'solver': 'lsqr'}",0.5166666666666667,0.03280836614171588
+{'solver': 'svd'},0.2708333333333333,0.05980291706003052
+"{'shrinkage': None, 'solver': 'lsqr'}",0.19999999999999998,0.027003086243366083

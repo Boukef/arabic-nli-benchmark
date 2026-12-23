@@ -1,0 +1,2 @@
+params,mean_cv_accuracy,std_cv_accuracy
+"{'alphas': (0.1, 1.0, 10.0), 'class_weight': 'balanced'}",0.4375,0.017677669529663705

@@ -1,0 +1,13 @@
+params,mean_cv_accuracy,std_cv_accuracy
+"{'metric': 'cosine', 'n_neighbors': 5, 'weights': 'distance'}",0.4833333333333334,0.04823265376162596
+"{'metric': 'euclidean', 'n_neighbors': 3, 'weights': 'distance'}",0.47500000000000003,0.046770717334674285
+"{'metric': 'cosine', 'n_neighbors': 3, 'weights': 'distance'}",0.4708333333333334,0.02124591463996993
+"{'metric': 'cosine', 'n_neighbors': 11, 'weights': 'distance'}",0.4708333333333334,0.02124591463996993
+"{'metric': 'euclidean', 'n_neighbors': 5, 'weights': 'distance'}",0.46249999999999997,0.027003086243366083
+"{'metric': 'cosine', 'n_neighbors': 3, 'weights': 'uniform'}",0.45,0.010206207261596585
+"{'metric': 'euclidean', 'n_neighbors': 5, 'weights': 'uniform'}",0.4458333333333333,0.04124789556921526
+"{'metric': 'cosine', 'n_neighbors': 5, 'weights': 'uniform'}",0.4375,0.04082482904638629
+"{'metric': 'euclidean', 'n_neighbors': 3, 'weights': 'uniform'}",0.4333333333333333,0.06640573937712178
+"{'metric': 'cosine', 'n_neighbors': 11, 'weights': 'uniform'}",0.4208333333333334,0.02946278254943948
+"{'metric': 'euclidean', 'n_neighbors': 11, 'weights': 'distance'}",0.3833333333333333,0.03280836614171587
+"{'metric': 'euclidean', 'n_neighbors': 11, 'weights': 'uniform'}",0.34166666666666673,0.01559023911155808

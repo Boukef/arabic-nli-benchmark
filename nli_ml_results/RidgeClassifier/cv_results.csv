@@ -1,0 +1,5 @@
+params,mean_cv_accuracy,std_cv_accuracy
+"{'alpha': 100.0, 'class_weight': 'balanced'}",0.5166666666666667,0.02124591463996994
+"{'alpha': 10.0, 'class_weight': 'balanced'}",0.4375,0.017677669529663705
+"{'alpha': 1.0, 'class_weight': 'balanced'}",0.39999999999999997,0.04677071733467426
+"{'alpha': 0.1, 'class_weight': 'balanced'}",0.3875,0.06208193510729724

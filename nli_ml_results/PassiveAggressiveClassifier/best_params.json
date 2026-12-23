@@ -1,0 +1,5 @@
+{
+  "C": 0.01,
+  "class_weight": "balanced",
+  "max_iter": 500
+}

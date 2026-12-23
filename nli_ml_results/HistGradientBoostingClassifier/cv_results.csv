@@ -1,0 +1,9 @@
+params,mean_cv_accuracy,std_cv_accuracy
+"{'learning_rate': 0.1, 'max_depth': 10, 'max_iter': 200}",0.39166666666666666,0.03864007706456541
+"{'learning_rate': 0.1, 'max_depth': None, 'max_iter': 200}",0.39166666666666666,0.03864007706456541
+"{'learning_rate': 0.05, 'max_depth': None, 'max_iter': 200}",0.3833333333333333,0.05034602488997738
+"{'learning_rate': 0.05, 'max_depth': 10, 'max_iter': 200}",0.3833333333333333,0.05034602488997738
+"{'learning_rate': 0.05, 'max_depth': 10, 'max_iter': 100}",0.37083333333333335,0.05237418787490223
+"{'learning_rate': 0.05, 'max_depth': None, 'max_iter': 100}",0.37083333333333335,0.05237418787490223
+"{'learning_rate': 0.1, 'max_depth': None, 'max_iter': 100}",0.35833333333333334,0.056211406513466844
+"{'learning_rate': 0.1, 'max_depth': 10, 'max_iter': 100}",0.35833333333333334,0.056211406513466844

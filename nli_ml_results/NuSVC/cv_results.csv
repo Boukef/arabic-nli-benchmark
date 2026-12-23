@@ -1,0 +1,7 @@
+params,mean_cv_accuracy,std_cv_accuracy
+"{'class_weight': 'balanced', 'kernel': 'linear', 'nu': 0.5}",0.5083333333333334,0.02124591463996993
+"{'class_weight': 'balanced', 'kernel': 'linear', 'nu': 0.3}",0.5,0.010206207261596562
+"{'class_weight': 'balanced', 'kernel': 'linear', 'nu': 0.1}",0.49166666666666664,0.01559023911155808
+"{'class_weight': 'balanced', 'kernel': 'rbf', 'nu': 0.1}",0.45416666666666666,0.01559023911155808
+"{'class_weight': 'balanced', 'kernel': 'rbf', 'nu': 0.3}",0.45416666666666666,0.01559023911155808
+"{'class_weight': 'balanced', 'kernel': 'rbf', 'nu': 0.5}",0.45416666666666666,0.01559023911155808

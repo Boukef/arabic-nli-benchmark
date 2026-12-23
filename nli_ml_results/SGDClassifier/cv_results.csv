@@ -1,0 +1,19 @@
+params,mean_cv_accuracy,std_cv_accuracy
+"{'alpha': 0.01, 'class_weight': 'balanced', 'loss': 'log_loss', 'max_iter': 500, 'penalty': 'l2'}",0.5125000000000001,0.02700308624336609
+"{'alpha': 0.01, 'class_weight': 'balanced', 'loss': 'hinge', 'max_iter': 500, 'penalty': 'l2'}",0.5083333333333333,0.005892556509887875
+"{'alpha': 0.01, 'class_weight': 'balanced', 'loss': 'modified_huber', 'max_iter': 500, 'penalty': 'l2'}",0.49583333333333335,0.011785113019775776
+"{'alpha': 0.001, 'class_weight': 'balanced', 'loss': 'modified_huber', 'max_iter': 500, 'penalty': 'elasticnet'}",0.4958333333333333,0.025685058345704066
+"{'alpha': 0.001, 'class_weight': 'balanced', 'loss': 'hinge', 'max_iter': 500, 'penalty': 'l2'}",0.4916666666666667,0.03280836614171587
+"{'alpha': 0.01, 'class_weight': 'balanced', 'loss': 'log_loss', 'max_iter': 500, 'penalty': 'elasticnet'}",0.4916666666666667,0.031180478223116183
+"{'alpha': 0.01, 'class_weight': 'balanced', 'loss': 'hinge', 'max_iter': 500, 'penalty': 'elasticnet'}",0.48750000000000004,0.056825757070774405
+"{'alpha': 0.001, 'class_weight': 'balanced', 'loss': 'modified_huber', 'max_iter': 500, 'penalty': 'l2'}",0.48333333333333334,0.021245914639969915
+"{'alpha': 0.0001, 'class_weight': 'balanced', 'loss': 'modified_huber', 'max_iter': 500, 'penalty': 'l2'}",0.4791666666666667,0.03280836614171588
+"{'alpha': 0.001, 'class_weight': 'balanced', 'loss': 'log_loss', 'max_iter': 500, 'penalty': 'l2'}",0.4791666666666667,0.015590239111558084
+"{'alpha': 0.01, 'class_weight': 'balanced', 'loss': 'modified_huber', 'max_iter': 500, 'penalty': 'elasticnet'}",0.4791666666666667,0.011785113019775776
+"{'alpha': 0.0001, 'class_weight': 'balanced', 'loss': 'log_loss', 'max_iter': 500, 'penalty': 'l2'}",0.4708333333333334,0.02124591463996993
+"{'alpha': 0.001, 'class_weight': 'balanced', 'loss': 'hinge', 'max_iter': 500, 'penalty': 'elasticnet'}",0.4708333333333334,0.03118047822311616
+"{'alpha': 0.0001, 'class_weight': 'balanced', 'loss': 'hinge', 'max_iter': 500, 'penalty': 'l2'}",0.4583333333333333,0.05237418787490221
+"{'alpha': 0.001, 'class_weight': 'balanced', 'loss': 'log_loss', 'max_iter': 500, 'penalty': 'elasticnet'}",0.45416666666666666,0.025685058345704066
+"{'alpha': 0.0001, 'class_weight': 'balanced', 'loss': 'modified_huber', 'max_iter': 500, 'penalty': 'elasticnet'}",0.4458333333333333,0.03584302194601093
+"{'alpha': 0.0001, 'class_weight': 'balanced', 'loss': 'hinge', 'max_iter': 500, 'penalty': 'elasticnet'}",0.44166666666666665,0.031180478223116162
+"{'alpha': 0.0001, 'class_weight': 'balanced', 'loss': 'log_loss', 'max_iter': 500, 'penalty': 'elasticnet'}",0.4291666666666667,0.05621140651346685

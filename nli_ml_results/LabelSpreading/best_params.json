@@ -1,0 +1,6 @@
+{
+  "alpha": 0.2,
+  "kernel": "knn",
+  "max_iter": 50,
+  "n_neighbors": 5
+}

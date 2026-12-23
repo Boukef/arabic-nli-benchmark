@@ -1,0 +1,5 @@
+{
+  "kernel": "knn",
+  "max_iter": 500,
+  "n_neighbors": 5
+}

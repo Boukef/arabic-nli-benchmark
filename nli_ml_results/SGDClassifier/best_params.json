@@ -1,0 +1,7 @@
+{
+  "alpha": 0.01,
+  "class_weight": "balanced",
+  "loss": "log_loss",
+  "max_iter": 500,
+  "penalty": "l2"
+}

@@ -1,0 +1,4 @@
+{
+  "metric": "euclidean",
+  "shrink_threshold": 0.1
+}

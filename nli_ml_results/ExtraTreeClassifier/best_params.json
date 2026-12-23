@@ -1,0 +1,5 @@
+{
+  "class_weight": "balanced",
+  "criterion": "entropy",
+  "max_depth": null
+}

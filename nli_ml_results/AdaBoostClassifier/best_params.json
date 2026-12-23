@@ -1,0 +1,4 @@
+{
+  "learning_rate": 1.0,
+  "n_estimators": 100
+}

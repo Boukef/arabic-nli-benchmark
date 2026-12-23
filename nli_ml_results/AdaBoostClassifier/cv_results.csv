@@ -1,0 +1,5 @@
+params,mean_cv_accuracy,std_cv_accuracy
+"{'learning_rate': 1.0, 'n_estimators': 100}",0.35000000000000003,0.017677669529663678
+"{'learning_rate': 0.5, 'n_estimators': 100}",0.3416666666666666,0.031180478223116183
+"{'learning_rate': 1.0, 'n_estimators': 50}",0.3333333333333333,0.031180478223116183
+"{'learning_rate': 0.5, 'n_estimators': 50}",0.2833333333333334,0.02124591463996993

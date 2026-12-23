@@ -1,0 +1,7 @@
+params,mean_cv_accuracy,std_cv_accuracy
+"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 30}",0.26666666666666666,0.058034951154933824
+"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': None}",0.26666666666666666,0.058034951154933824
+"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 30}",0.25833333333333336,0.07660323462854265
+"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': None}",0.25833333333333336,0.07660323462854265
+"{'class_weight': 'balanced', 'criterion': 'gini', 'max_depth': 10}",0.25,0.01767766952966369
+"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 10}",0.22083333333333333,0.041247895569215286

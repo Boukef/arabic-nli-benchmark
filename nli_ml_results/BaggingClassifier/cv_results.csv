@@ -1,0 +1,5 @@
+params,mean_cv_accuracy,std_cv_accuracy
+"{'max_samples': 0.75, 'n_estimators': 50}",0.4083333333333334,0.02124591463996993
+"{'max_samples': 1.0, 'n_estimators': 50}",0.39166666666666666,0.04714045207910316
+"{'max_samples': 0.75, 'n_estimators': 20}",0.325,0.04082482904638629
+"{'max_samples': 1.0, 'n_estimators': 20}",0.325,0.05400617248673217

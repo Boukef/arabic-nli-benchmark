@@ -1,0 +1,5 @@
+params,mean_cv_accuracy,std_cv_accuracy
+"{'alpha': 0.2, 'kernel': 'knn', 'max_iter': 50, 'n_neighbors': 5}",0.4041666666666666,0.042491829279939886
+"{'alpha': 0.5, 'kernel': 'knn', 'max_iter': 50, 'n_neighbors': 5}",0.3833333333333333,0.031180478223116183
+"{'alpha': 0.2, 'kernel': 'knn', 'max_iter': 50, 'n_neighbors': 7}",0.3375000000000001,0.010206207261596562
+"{'alpha': 0.5, 'kernel': 'knn', 'max_iter': 50, 'n_neighbors': 7}",0.31666666666666665,0.011785113019775804

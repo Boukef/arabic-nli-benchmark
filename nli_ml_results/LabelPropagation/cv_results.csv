@@ -1,0 +1,3 @@
+params,mean_cv_accuracy,std_cv_accuracy
+"{'kernel': 'knn', 'max_iter': 500, 'n_neighbors': 5}",0.4458333333333333,0.04124789556921526
+"{'kernel': 'knn', 'max_iter': 500, 'n_neighbors': 7}",0.4000000000000001,0.010206207261596562

@@ -1,0 +1,13 @@
+params,mean_cv_accuracy,std_cv_accuracy
+"{'activation': 'relu', 'alpha': 0.0001, 'hidden_layer_sizes': (128,), 'max_iter': 300}",0.4458333333333333,0.06795627679291705
+"{'activation': 'relu', 'alpha': 0.001, 'hidden_layer_sizes': (128,), 'max_iter': 300}",0.4458333333333333,0.06795627679291705
+"{'activation': 'tanh', 'alpha': 0.001, 'hidden_layer_sizes': (128,), 'max_iter': 300}",0.4458333333333333,0.02946278254943948
+"{'activation': 'tanh', 'alpha': 0.0001, 'hidden_layer_sizes': (128,), 'max_iter': 300}",0.4458333333333333,0.02946278254943948
+"{'activation': 'tanh', 'alpha': 0.001, 'hidden_layer_sizes': (256,), 'max_iter': 300}",0.44166666666666665,0.07240894665409486
+"{'activation': 'tanh', 'alpha': 0.0001, 'hidden_layer_sizes': (256,), 'max_iter': 300}",0.44166666666666665,0.07240894665409486
+"{'activation': 'relu', 'alpha': 0.001, 'hidden_layer_sizes': (128, 64), 'max_iter': 300}",0.43333333333333335,0.04602233757161358
+"{'activation': 'relu', 'alpha': 0.0001, 'hidden_layer_sizes': (128, 64), 'max_iter': 300}",0.43333333333333335,0.04602233757161358
+"{'activation': 'relu', 'alpha': 0.0001, 'hidden_layer_sizes': (256,), 'max_iter': 300}",0.425,0.035355339059327355
+"{'activation': 'relu', 'alpha': 0.001, 'hidden_layer_sizes': (256,), 'max_iter': 300}",0.425,0.035355339059327355
+"{'activation': 'tanh', 'alpha': 0.0001, 'hidden_layer_sizes': (128, 64), 'max_iter': 300}",0.42083333333333334,0.06152009608430585
+"{'activation': 'tanh', 'alpha': 0.001, 'hidden_layer_sizes': (128, 64), 'max_iter': 300}",0.42083333333333334,0.06152009608430585

@@ -1,0 +1,6 @@
+{
+  "best_cv_score": 0.41250000000000003,
+  "val_accuracy": 0.4262295081967213,
+  "val_balanced_accuracy": 0.32927604802604804,
+  "val_f1_weighted": 0.3572859744990893
+}

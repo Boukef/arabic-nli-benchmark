@@ -1,0 +1,4 @@
+params,mean_cv_accuracy,std_cv_accuracy
+"{'C': 0.01, 'class_weight': 'balanced', 'max_iter': 500}",0.4791666666666667,0.023570226039551553
+"{'C': 0.1, 'class_weight': 'balanced', 'max_iter': 500}",0.4791666666666667,0.023570226039551553
+"{'C': 1.0, 'class_weight': 'balanced', 'max_iter': 500}",0.4791666666666667,0.023570226039551553
