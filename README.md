@@ -90,4 +90,4 @@ A full run took about 3 minutes on a Colab CPU.
 Python, scikit-learn, pandas, NumPy, matplotlib
 
 ## Author
-[Your name] · [LinkedIn link]
+Buokef · [https://www.linkedin.com/in/boukef/]
