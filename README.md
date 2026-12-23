@@ -2,7 +2,7 @@
 
 Predicts a learner's **mother tongue** from the Arabic text they wrote, and benchmarks **28 scikit-learn classifiers** on the same feature set.
 
-![Classifier benchmark](results.png)
+![Classifier benchmark](nli_ml_results/results.png)
 
 ## Task and data
 - **Source:** Arabic Learner Corpus (https://www.arabiclearnercorpus.com/), obtained under licence.
